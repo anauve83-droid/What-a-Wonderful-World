@@ -1,0 +1,1150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605211302410CMWCO</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260521130241RBOETF</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>What A Wonderful World </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana Viedma Ruiz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje en la que los alumnos de 3º de ESO (Inglés) trabajarán la cultura, y más concretamente, las maravillas del mundo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779361330742</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpfdslq3-55niyg5bh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>What a Wonderful World</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>What a Wonderful World</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>What a Wonderful World</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslq3-55niyg5bh</odePageId>
+      <odeBlockId>block-1779101385456-3f63dj2cy</odeBlockId>
+      <blockName>SdA: What a Wonderful World</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslq3-55niyg5bh</odePageId>
+          <odeBlockId>block-1779101385456-3f63dj2cy</odeBlockId>
+          <odeIdeviceId>idevice-1779101385454-1wy5ks2cj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Portada_page-0001.jpg" width="1200" height="675" alt="" /></p>
+<p>Ana Viedma Ruiz. What a Wonderful World (<a href="https://creativecommons.org/licenses/?lang=es" title="">CC BY-NC-SA</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779101385454-1wy5ks2cj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Portada_page-0001.jpg\" width=\"1200\" height=\"675\" alt=\"\" /></p>\n<p>Ana Viedma Ruiz. What a Wonderful World (<a href=\"https://creativecommons.org/licenses/?lang=es\" title=\"\">CC BY-NC-SA</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslq8-hibbi2mpz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y Descripción</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y Descripción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslq8-hibbi2mpz</odePageId>
+      <odeBlockId>block-1779096454694-q6lw7fz95</odeBlockId>
+      <blockName>Información Básica de la Situación de Aprendizaje</blockName>
+      <iconName>suitcase</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslq8-hibbi2mpz</odePageId>
+          <odeBlockId>block-1779096454694-q6lw7fz95</odeBlockId>
+          <odeIdeviceId>idevice-1779096454690-wub82wmbz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/2.1.What a Wonderful World!_page-0001.jpg" width="1200" height="3000" alt="" /></p>
+<p>Ana Viedma Ruiz. What a wonderful world (<a href="https://creativecommons.org/licenses/?lang=es" title="">CC BY-NC-SA</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779096454690-wub82wmbz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/2.1.What a Wonderful World!_page-0001.jpg\" width=\"1200\" height=\"3000\" alt=\"\" /></p>\n<p>Ana Viedma Ruiz. What a wonderful world (<a href=\"https://creativecommons.org/licenses/?lang=es\" title=\"\">CC BY-NC-SA</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslq9-ls15dsi4o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad en la Red</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en la Red</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en la Red</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Seguridad en la Red</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslq9-ls15dsi4o</odePageId>
+      <odeBlockId>block-1779099142722-hg53j8gxx</odeBlockId>
+      <blockName>Consejos para la protección de datos personales del alumnado y garantía de derechos digitales.</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslq9-ls15dsi4o</odePageId>
+          <odeBlockId>block-1779099142722-hg53j8gxx</odeBlockId>
+          <odeIdeviceId>idevice-1779099142720-wt2w9nylw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/2.3.Seguridad en la red_page-0001.jpg" width="1200" height="3000" alt="" /></p>
+<p>Ana Viedma Ruiz. What a Wonderful World (<a href="https://creativecommons.org/licenses/?lang=es" title="">CC BY-NC-SA</a>)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779099142720-wt2w9nylw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/2.3.Seguridad en la red_page-0001.jpg\" width=\"1200\" height=\"3000\" alt=\"\" /></p>\n<p>Ana Viedma Ruiz. What a Wonderful World (<a href=\"https://creativecommons.org/licenses/?lang=es\" title=\"\">CC BY-NC-SA</a>)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqb-3alhpot35</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto Final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqb-3alhpot35</odePageId>
+      <odeBlockId>block-1779103028258-85k814www</odeBlockId>
+      <blockName>Descripción del producto final de la SdA</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqb-3alhpot35</odePageId>
+          <odeBlockId>block-1779103028258-85k814www</odeBlockId>
+          <odeIdeviceId>idevice-1779103028256-7tpo6raly</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Situación de Aprendizaje: <em>What a Wonderful World</em></strong></p>
+<p><strong>Producto Final</strong></p>
+<p>En esta situación de aprendizaje, el alumnado va a trabajar con las maravillas del mundo. El producto final será la presentación de una nueva maravilla, para su posible inclusión en el listado que ya existe</p>
+<p>Para ello, realizarán una infografía o póster, a través de Canva o Genially, en el que aparezcan los datos básicos de su nueva maravilla (nombre, localización, imagen, interés cultural o turístico...), que constará como un resumen de la propuesta. </p>
+<p>Además de ello, realizarán un vídeo informativo son su propuesta. Para la realización de esta tarea podrán hacer uso de herramientas como: Wevideo, Chipchamp, Hippovideo o Kizoa. Los alumnos podrán grabar este vídeo en nuestra aula del futuro, en la que contamos con un croma y una cámara de vídeo, y lo editarán en uno de los ordenadores portátiles de los que cuenta el centro para que todo el alumnado tenga acceso a las nuevas tecnologías y a internet. Aquí desarrollarán la información resumida que aparece en el póster o infografía.</p>
+<p>Estas herramientas han sido seleccionadas en función del uso que realizan de ellas el alumnado. Están muy familiarizados con el uso de Canva o Genially, y, no tanto, con los editores de vídeos. No obstante, puede ser un buen momento para aprender el uso de una nueva herramienta digital, ya que ellos acostumbran a grabar y publicar vídeos constantemente en redes sociales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779103028256-7tpo6raly","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Situación de Aprendizaje: <em>What a Wonderful World</em></strong></p>\n<p><strong>Producto Final</strong></p>\n<p>En esta situación de aprendizaje, el alumnado va a trabajar con las maravillas del mundo. El producto final será la presentación de una nueva maravilla, para su posible inclusión en el listado que ya existe</p>\n<p>Para ello, realizarán una infografía o póster, a través de Canva o Genially, en el que aparezcan los datos básicos de su nueva maravilla (nombre, localización, imagen, interés cultural o turístico...), que constará como un resumen de la propuesta. </p>\n<p>Además de ello, realizarán un vídeo informativo son su propuesta. Para la realización de esta tarea podrán hacer uso de herramientas como: Wevideo, Chipchamp, Hippovideo o Kizoa. Los alumnos podrán grabar este vídeo en nuestra aula del futuro, en la que contamos con un croma y una cámara de vídeo, y lo editarán en uno de los ordenadores portátiles de los que cuenta el centro para que todo el alumnado tenga acceso a las nuevas tecnologías y a internet. Aquí desarrollarán la información resumida que aparece en el póster o infografía.</p>\n<p>Estas herramientas han sido seleccionadas en función del uso que realizan de ellas el alumnado. Están muy familiarizados con el uso de Canva o Genially, y, no tanto, con los editores de vídeos. No obstante, puede ser un buen momento para aprender el uso de una nueva herramienta digital, ya que ellos acostumbran a grabar y publicar vídeos constantemente en redes sociales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqd-zrbzsj2tv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos Digitales</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqd-zrbzsj2tv</odePageId>
+      <odeBlockId>block-1779104089669-1vcsuf4nh</odeBlockId>
+      <blockName>Herramientas digitales para desarrollar la SdA</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqd-zrbzsj2tv</odePageId>
+          <odeBlockId>block-1779104089669-1vcsuf4nh</odeBlockId>
+          <odeIdeviceId>idevice-1779104089665-hp40oanw7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En los siguientes enlaces pueden encontrarse mapas conceptuales con los principales recursos que utilizaremos en la SdA, así como webs, actividades, aplicaciones, vídeos y otra información de interés:</p>
+<p><a href="https://padlet.com/avierui343/what-a-wonderful-world-srnsypklxm77azra" title="">Padlet</a></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAw5PnuMAA41_W3T4Ow==" title="">Symbaloo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779104089665-hp40oanw7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En los siguientes enlaces pueden encontrarse mapas conceptuales con los principales recursos que utilizaremos en la SdA, así como webs, actividades, aplicaciones, vídeos y otra información de interés:</p>\n<p><a href=\"https://padlet.com/avierui343/what-a-wonderful-world-srnsypklxm77azra\" title=\"\">Padlet</a></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAw5PnuMAA41_W3T4Ow==\" title=\"\">Symbaloo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqd-ubl9tlvke</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Secuenciación Didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqd-ubl9tlvke</odePageId>
+      <odeBlockId>block-1779180962796-w1ktgierj</odeBlockId>
+      <blockName>Línea temporal que presenta de forma organizada las actividades y tareas de la SdA</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqd-ubl9tlvke</odePageId>
+          <odeBlockId>block-1779180962796-w1ktgierj</odeBlockId>
+          <odeIdeviceId>idevice-1779180962792-gbyj7dgk3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/7.1.Línea de Tiempo What a Wonderful World!_page-0001.jpg" width="1200" height="900" alt="" /></p>
+<p>Ana Viedma Ruiz. What a Wonderful World <a href="https://creativecommons.org/licenses/?lang=es" title="">(CC BY-NC-SA)</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779180962792-gbyj7dgk3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/7.1.Línea de Tiempo What a Wonderful World!_page-0001.jpg\" width=\"1200\" height=\"900\" alt=\"\" /></p>\n<p>Ana Viedma Ruiz. What a Wonderful World <a href=\"https://creativecommons.org/licenses/?lang=es\" title=\"\">(CC BY-NC-SA)</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqe-ovn3femre</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqe-ovn3femre</odePageId>
+      <odeBlockId>block-1779263612579-7hbiuhxod</odeBlockId>
+      <blockName>Kahoot</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqe-ovn3femre</odePageId>
+          <odeBlockId>block-1779263612579-7hbiuhxod</odeBlockId>
+          <odeIdeviceId>idevice-1779263612574-8g61f52f1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Kahoot.png" width="1200" height="567" alt="" /></p>
+<p>Ana Viedma Ruiz. What a Wonderful World <a href="https://creativecommons.org/licenses/?lang=es" title="">(CC BY-NC-SA)</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779263612574-8g61f52f1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Kahoot.png\" width=\"1200\" height=\"567\" alt=\"\" /></p>\n<p>Ana Viedma Ruiz. What a Wonderful World <a href=\"https://creativecommons.org/licenses/?lang=es\" title=\"\">(CC BY-NC-SA)</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpfdslqe-ovn3femre</odePageId>
+      <odeBlockId>block-1779263681648-q7s9te08g</odeBlockId>
+      <blockName>Rúbrica exposición oral</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqe-ovn3femre</odePageId>
+          <odeBlockId>block-1779263681648-q7s9te08g</odeBlockId>
+          <odeIdeviceId>idevice-1779263681649-94nn6ykuw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 342px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 24.9539%; height: 33px;"><br /></td>
+<td style="width: 24.9539%; text-align: center; height: 33px;"><strong>0</strong></td>
+<td style="width: 24.9539%; height: 33px; text-align: center;"><strong>1</strong></td>
+<td style="width: 24.9539%; height: 33px; text-align: center;"><strong>2</strong></td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9539%; height: 57px; text-align: center;"><strong>Fluency and body language</strong></td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La fluidez y el lenguaje corporal es totalmente deficiente</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La fluidez y el lengua corporal es mejorable en algunos aspectos</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La fluidez y lenguaje corporal es totalmente adecuada</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9539%; height: 57px; text-align: center;"><strong>Organization and sequencing</strong></td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La presentación no sigue un orden coherente y lógica</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La presentación está bien organizada pero no tiene un orden lógico</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">La presentación está bien organizada y estructurada</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9539%; height: 57px; text-align: center;"><strong>English usage</strong></td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El uso de la lengua inglesa es muy deficiente</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El uso de la lengua inglesa es bueno</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El uso de la lengua inglesa es adecuado</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9539%; height: 57px; text-align: center;"><strong>Interest and originality</strong></td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El tema tratado no es original ni interesante</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El tema es interesante pero no es original</td>
+<td style="width: 24.9539%; height: 57px; text-align: center;">El tema es interesante y original</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 24.9539%; height: 81px; text-align: center;"><strong>Answers and questions</strong></td>
+<td style="width: 24.9539%; height: 81px; text-align: center;">No responde a las preguntas presentadas por el profesor y compañeros</td>
+<td style="width: 24.9539%; height: 81px; text-align: center;">El alumno/a responde a algunas de las preguntas planteadas por compañeros y profesor</td>
+<td style="width: 24.9539%; height: 81px; text-align: center;">El alumno/a responde a todas las preguntas realizadas por compañeros y profesor</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779263681649-94nn6ykuw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 342px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9539%; height: 33px;\"><br /></td>\n<td style=\"width: 24.9539%; text-align: center; height: 33px;\"><strong>0</strong></td>\n<td style=\"width: 24.9539%; height: 33px; text-align: center;\"><strong>1</strong></td>\n<td style=\"width: 24.9539%; height: 33px; text-align: center;\"><strong>2</strong></td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\"><strong>Fluency and body language</strong></td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La fluidez y el lenguaje corporal es totalmente deficiente</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La fluidez y el lengua corporal es mejorable en algunos aspectos</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La fluidez y lenguaje corporal es totalmente adecuada</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\"><strong>Organization and sequencing</strong></td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La presentación no sigue un orden coherente y lógica</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La presentación está bien organizada pero no tiene un orden lógico</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">La presentación está bien organizada y estructurada</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\"><strong>English usage</strong></td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El uso de la lengua inglesa es muy deficiente</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El uso de la lengua inglesa es bueno</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El uso de la lengua inglesa es adecuado</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\"><strong>Interest and originality</strong></td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El tema tratado no es original ni interesante</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El tema es interesante pero no es original</td>\n<td style=\"width: 24.9539%; height: 57px; text-align: center;\">El tema es interesante y original</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 24.9539%; height: 81px; text-align: center;\"><strong>Answers and questions</strong></td>\n<td style=\"width: 24.9539%; height: 81px; text-align: center;\">No responde a las preguntas presentadas por el profesor y compañeros</td>\n<td style=\"width: 24.9539%; height: 81px; text-align: center;\">El alumno/a responde a algunas de las preguntas planteadas por compañeros y profesor</td>\n<td style=\"width: 24.9539%; height: 81px; text-align: center;\">El alumno/a responde a todas las preguntas realizadas por compañeros y profesor</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqg-iu7twohtm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqg-iu7twohtm</odePageId>
+      <odeBlockId>block-1779185827928-9ugbaydbl</odeBlockId>
+      <blockName>Tareas, criterios, agrupamientos, tiempo y herramientas.</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqg-iu7twohtm</odePageId>
+          <odeBlockId>block-1779185827928-9ugbaydbl</odeBlockId>
+          <odeIdeviceId>idevice-1779185827926-vvukly495</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="4" style="width: 100%; height: 1191px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 19.9609%; text-align: center; height: 33px;"><strong>TAREA</strong></td>
+<td style="width: 19.9609%; text-align: center; height: 33px;"><strong>CRITERIO DE EVALUACIÓN</strong></td>
+<td style="width: 19.9609%; text-align: center; height: 33px;"><strong>AGRUPAMIENTO</strong></td>
+<td style="width: 19.9609%; text-align: center; height: 33px;"><strong>TIEMPO</strong></td>
+<td style="width: 19.9723%; text-align: center; height: 33px;"><strong>HERRAMIENTA</strong></td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9609%; height: 105px; text-align: left;">Actividad de introducción y conocimientos previos: contesta preguntas sobre el tema<br /></td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">1.1., 1.2., 1.3., 2.2., 2.3., 3.1., 3.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">  Grupo Completo</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">15 minutos</td>
+<td style="width: 19.9723%; height: 105px; text-align: center;">Quizziz, Classroom</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 19.9609%; height: 81px;">Pon a prueba tu memoria sobre la sesión anterior (Test your Memory)</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">1.1., 1.2., 1.3., 5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;"> Individual</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">15 minutos</td>
+<td style="width: 19.9723%; height: 81px; text-align: center;">Interacty me, Classroom</td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9609%; height: 105px;">Viaja virtualmente por el mundo buscando las maravillas reconocidas en la actualidad (Travel the World)</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">En parejas</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">20 minutos</td>
+<td style="width: 19.9723%; height: 105px; text-align: center;">Google Earth</td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9609%; height: 105px;">Localiza en el mapa los lugares en los que se encuentran las maravillas del mundo (Locate in a Map)</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">5.2., 5.3., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">En parejas</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">15 minutos</td>
+<td style="width: 19.9723%; height: 105px; text-align: center;">Educaplay, Classroom</td>
+</tr>
+<tr style="height: 129px;">
+<td style="width: 19.9609%; height: 129px;">Lee sobre aspectos o hechos interesantes de las distintas maravillas del mundo (Interesting Facts about the Wonders)</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">1.1., 1.2., 1.3., 4.1., 4.2.,, 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">15 minutos</td>
+<td style="width: 19.9723%; height: 129px; text-align: center;">The Fact Site, Classroom</td>
+</tr>
+<tr style="height: 105px;">
+<td style="width: 19.9609%; height: 105px;">Crea un kahoot con preguntas sobre aspectos interesantes (Test your classmates)</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">En grupos de 2-3 alumnos/as</td>
+<td style="width: 19.9609%; height: 105px; text-align: center;">20 minutos</td>
+<td style="width: 19.9723%; height: 105px; text-align: center;">Kahoot</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 19.9609%; height: 81px;">Contesta al kahoot de los compañeros realizado anteriormente</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">1.1., 1.2., 1.3., 2.2., 2.3., 3.1., 3.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">30-40 minutos</td>
+<td style="width: 19.9723%; height: 81px; text-align: center;">Kahoot</td>
+</tr>
+<tr style="height: 129px;">
+<td style="width: 19.9609%; height: 129px;">Crea un folleto o infografía sobre la octava maravilla del mundo que tú propones (Brochure of the New Wonder)</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">1.1., 1.2., 1.3., 2.1., 2.2., 2.3., 4.1., 4.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 129px; text-align: center;">30 minutos</td>
+<td style="width: 19.9723%; height: 129px; text-align: center;">Canva, Genially, Classroom</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 19.9609%; height: 81px;">Crea un mapa interactivo para llegar a la octava maravilla (Story Map)</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">4.1., 4.2., 5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">1-2 horas</td>
+<td style="width: 19.9723%; height: 81px; text-align: center;">Story Map, Classroom</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 19.9609%; height: 81px;">Crea un vídeo promocional de tu octava maravilla (The 8th Wonder of the World)</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">2.1., 2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 81px; text-align: center;">2-3 horas</td>
+<td style="width: 19.9723%; height: 81px; text-align: center;">Wevideo, Climpchamp, Hippovideo, Kizoa, Animoto, Classroom</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 19.9609%; height: 57px;">Presentación del trabajo final</td>
+<td style="width: 19.9609%; height: 57px; text-align: center;">2.1., 2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>
+<td style="width: 19.9609%; height: 57px; text-align: center;">Individual</td>
+<td style="width: 19.9609%; height: 57px; text-align: center;">1-2 horas</td>
+<td style="width: 19.9723%; height: 57px; text-align: center;">Canva, Genially, Story Map, Wevideo, Climpchamp, Hippovideo, Kizoa, Animoto</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779185827926-vvukly495","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"4\" style=\"width: 100%; height: 1191px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9609%; text-align: center; height: 33px;\"><strong>TAREA</strong></td>\n<td style=\"width: 19.9609%; text-align: center; height: 33px;\"><strong>CRITERIO DE EVALUACIÓN</strong></td>\n<td style=\"width: 19.9609%; text-align: center; height: 33px;\"><strong>AGRUPAMIENTO</strong></td>\n<td style=\"width: 19.9609%; text-align: center; height: 33px;\"><strong>TIEMPO</strong></td>\n<td style=\"width: 19.9723%; text-align: center; height: 33px;\"><strong>HERRAMIENTA</strong></td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9609%; height: 105px; text-align: left;\">Actividad de introducción y conocimientos previos: contesta preguntas sobre el tema<br /></td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">1.1., 1.2., 1.3., 2.2., 2.3., 3.1., 3.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">  Grupo Completo</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">15 minutos</td>\n<td style=\"width: 19.9723%; height: 105px; text-align: center;\">Quizziz, Classroom</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 19.9609%; height: 81px;\">Pon a prueba tu memoria sobre la sesión anterior (Test your Memory)</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">1.1., 1.2., 1.3., 5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\"> Individual</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">15 minutos</td>\n<td style=\"width: 19.9723%; height: 81px; text-align: center;\">Interacty me, Classroom</td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9609%; height: 105px;\">Viaja virtualmente por el mundo buscando las maravillas reconocidas en la actualidad (Travel the World)</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">En parejas</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">20 minutos</td>\n<td style=\"width: 19.9723%; height: 105px; text-align: center;\">Google Earth</td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9609%; height: 105px;\">Localiza en el mapa los lugares en los que se encuentran las maravillas del mundo (Locate in a Map)</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">5.2., 5.3., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">En parejas</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">15 minutos</td>\n<td style=\"width: 19.9723%; height: 105px; text-align: center;\">Educaplay, Classroom</td>\n</tr>\n<tr style=\"height: 129px;\">\n<td style=\"width: 19.9609%; height: 129px;\">Lee sobre aspectos o hechos interesantes de las distintas maravillas del mundo (Interesting Facts about the Wonders)</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">1.1., 1.2., 1.3., 4.1., 4.2.,, 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">15 minutos</td>\n<td style=\"width: 19.9723%; height: 129px; text-align: center;\">The Fact Site, Classroom</td>\n</tr>\n<tr style=\"height: 105px;\">\n<td style=\"width: 19.9609%; height: 105px;\">Crea un kahoot con preguntas sobre aspectos interesantes (Test your classmates)</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">En grupos de 2-3 alumnos/as</td>\n<td style=\"width: 19.9609%; height: 105px; text-align: center;\">20 minutos</td>\n<td style=\"width: 19.9723%; height: 105px; text-align: center;\">Kahoot</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 19.9609%; height: 81px;\">Contesta al kahoot de los compañeros realizado anteriormente</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">1.1., 1.2., 1.3., 2.2., 2.3., 3.1., 3.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">30-40 minutos</td>\n<td style=\"width: 19.9723%; height: 81px; text-align: center;\">Kahoot</td>\n</tr>\n<tr style=\"height: 129px;\">\n<td style=\"width: 19.9609%; height: 129px;\">Crea un folleto o infografía sobre la octava maravilla del mundo que tú propones (Brochure of the New Wonder)</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">1.1., 1.2., 1.3., 2.1., 2.2., 2.3., 4.1., 4.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 129px; text-align: center;\">30 minutos</td>\n<td style=\"width: 19.9723%; height: 129px; text-align: center;\">Canva, Genially, Classroom</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 19.9609%; height: 81px;\">Crea un mapa interactivo para llegar a la octava maravilla (Story Map)</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">4.1., 4.2., 5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">1-2 horas</td>\n<td style=\"width: 19.9723%; height: 81px; text-align: center;\">Story Map, Classroom</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 19.9609%; height: 81px;\">Crea un vídeo promocional de tu octava maravilla (The 8th Wonder of the World)</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">2.1., 2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 81px; text-align: center;\">2-3 horas</td>\n<td style=\"width: 19.9723%; height: 81px; text-align: center;\">Wevideo, Climpchamp, Hippovideo, Kizoa, Animoto, Classroom</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 19.9609%; height: 57px;\">Presentación del trabajo final</td>\n<td style=\"width: 19.9609%; height: 57px; text-align: center;\">2.1., 2.2., 2.3., 4.1., 4.2., 5.1., 5.2., 6.1., 6.2., 6.3.</td>\n<td style=\"width: 19.9609%; height: 57px; text-align: center;\">Individual</td>\n<td style=\"width: 19.9609%; height: 57px; text-align: center;\">1-2 horas</td>\n<td style=\"width: 19.9723%; height: 57px; text-align: center;\">Canva, Genially, Story Map, Wevideo, Climpchamp, Hippovideo, Kizoa, Animoto</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfdslqh-op1okazyr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfdslqh-op1okazyr</odePageId>
+      <odeBlockId>block-1779267049030-x1mws1ohe</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfdslqh-op1okazyr</odePageId>
+          <odeBlockId>block-1779267049030-x1mws1ohe</odeBlockId>
+          <odeIdeviceId>idevice-1779267049026-1iwfk05g3</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">What A Wonderful World </span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de Aprendizaje en la que los alumnos de 3º de ESO (Inglés) trabajarán la cultura, y más concretamente, las maravillas del mundo.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ana Viedma Ruiz</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
